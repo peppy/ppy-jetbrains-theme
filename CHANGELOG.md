@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.0.7] - 2026-12-10
+
 ### Changed
 - Fixed inlay hints using colors from dark theme in light mode
 - Fixed inactive selection using colors from dark theme in light mode
@@ -43,7 +45,8 @@
 ### Added
 - Initial release!
 
-[Unreleased]: https://github.com/peppy/ppy-jetbrains-theme/compare/v0.0.6...HEAD
+[Unreleased]: https://github.com/peppy/ppy-jetbrains-theme/compare/v0.0.7...HEAD
+[0.0.7]: https://github.com/peppy/ppy-jetbrains-theme/compare/v0.0.6...v0.0.7
 [0.0.6]: https://github.com/peppy/ppy-jetbrains-theme/compare/v0.0.5...v0.0.6
 [0.0.5]: https://github.com/peppy/ppy-jetbrains-theme/commits/v0.0.5
 [0.0.4]: https://github.com/peppy/ppy-jetbrains-theme/commits/v0.0.4

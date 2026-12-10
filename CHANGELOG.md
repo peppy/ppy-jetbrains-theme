@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### Changed
+- Fixed inlay hints using colors from dark theme in light mode
+- Fixed inactive selection using colors from dark theme in light mode
+
 ## [0.0.6] - 2023-10-04
 
 ### Changed

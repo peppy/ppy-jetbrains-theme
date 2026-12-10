@@ -1,4 +1,4 @@
-<scheme name="ppy Light" version="142" parent_scheme="Darcula">
+<scheme name="ppy Light" version="142" parent_scheme="Default">
   <option name="FONT_SCALE" value="1.0" />
   <metaInfo>
     <property name="created">2023-07-17T15:29:16</property>
@@ -36,6 +36,7 @@
     <option name="SELECTED_INDENT_GUIDE" value="d5d5db" />
     <option name="SELECTED_TEARLINE_COLOR" value="2c2c3c" />
     <option name="SELECTION_BACKGROUND" value="e5deff" />
+    <option name="SELECTION_BACKGROUND_INACTIVE" value="e5e5e5" />
     <option name="SEPARATOR_ABOVE_COLOR" value="2c2c3b" />
     <option name="ScrollBar.Mac.Transparent.thumbBorderColor" value="252526" />
     <option name="ScrollBar.Mac.Transparent.thumbColor" value="252526" />
@@ -50,8 +51,15 @@
     <option name="VCS_ANNOTATIONS_COLOR_5" value="f0f0f0" />
     <option name="VISUAL_INDENT_GUIDE" value="" />
     <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="ffdbbb" />
+    <option name="INLINE_VALUES" value="6a6a6a" />
   </colors>
   <attributes>
+    <option name="INLAY_DEFAULT">
+      <value>
+        <option name="FOREGROUND" value="595959" />
+        <option name="BACKGROUND" value="e3e3e3" />
+      </value>
+    </option>
     <option name="BREADCRUMBS_CURRENT">
       <value>
         <option name="FOREGROUND" value="bbbbbb" />
